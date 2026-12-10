@@ -21,7 +21,7 @@ A collection of Cisco Packet Tracer labs and IT support simulations documenting 
 | 07 | [EIGRP Dynamic Routing](./07-eigrp-routing) | EIGRP, AS configuration, neighbor adjacency, topology table |
 | 08 | [Small Office Helpdesk Network](./08-helpdesk-office-network) | DHCP, Wireless Router, Inter-network routing |
 | 09 | [IT Service Management (Jira)](./09-jira-service-management) | Ticketing, ITIL workflows, root cause analysis, helpdesk documentation |
-
+| 10 | [ServiceDesk Simulator Tickets](./10-servicedesk-simulator-tickets) | Real-world helpdesk ticketing, user account management, network troubleshooting |
 ---
 
 ## Skill Coverage
